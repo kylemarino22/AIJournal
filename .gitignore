@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+
+# Node / React
+node_modules/
+build/
+.pnp
+.pnp.js
+
+# IDE / OS specific
+.vscode/
+.idea/
+*.DS_Store
